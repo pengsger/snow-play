@@ -1,0 +1,25 @@
+{
+  "name": "冰雪英语小剧场",
+  "short_name": "冰雪英语",
+  "description": "看短动画，听英语，轮到你来说。",
+  "lang": "zh-CN",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eff5ff",
+  "theme_color": "#eff5ff",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
